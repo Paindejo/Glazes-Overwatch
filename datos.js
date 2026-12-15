@@ -316,4 +316,8 @@ const PUNTUACIONES = [
   { jugador: "CamposSG", heroe: "Genji",     puntos: 4800, fecha: "2026-11-06" },
   { jugador: "Paindej0_", heroe: "Genji",     puntos: 4450, fecha: "2026-11-06" },
   { jugador: "Frijolbay0_", heroe: "Junker Queen",     puntos: 4030, fecha: "2026-11-08" },
+  { jugador: "Pende_gi0_", heroe: "Brigitte",     puntos: 2350, fecha: "2026-12-14" },
+  { jugador: "CamposSG", heroe: "Queen",     puntos: 3900, fecha: "2026-12-15" },
+  { jugador: "Pende_gi0_", heroe: "Genji",     puntos: 3000, fecha: "2026-12-15" },
+  { jugador: "vBandamsfan7", heroe: "Doomfist",     puntos: 4200, fecha: "2026-12-15" },
 ];
